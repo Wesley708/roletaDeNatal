@@ -1,0 +1,6 @@
+{
+  "name": "Estúdio Dado 3D",
+  "description": "Visualizador e gerador interativo de dado 3D em WebGL com exportação GLB e stack Docker para Blender MCP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "blender": {
+      "command": "docker",
+      "args": [
+        "exec",
+        "-i",
+        "blender-mcp-studio",
+        "uvx",
+        "blender-mcp"
+      ]
+    }
+  }
+}

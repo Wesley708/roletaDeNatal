@@ -1,0 +1,12 @@
+services:
+  blender-mcp:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: blender-mcp-studio
+    ports:
+      - "9876:9876"
+    volumes:
+      - ./output:/output
+    stdin_open: true
+    tty: true
